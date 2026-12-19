@@ -1,0 +1,5 @@
+/zuhause
+*.db
+config.yaml
+registration.yaml
+.DS_Store
