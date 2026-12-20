@@ -17,7 +17,7 @@ var (
 
 var m = mxmain.BridgeMain{
 	Name:        "zuhause",
-	URL:         "https://github.com/denny99/matrix-home-assistant",
+	URL:         "https://github.com/denny99/mautrix-homeassistant",
 	Description: "Home Assistant und Hermes im Matrix-Messenger.",
 	Version:     "0.1.0",
 	Connector:   &connector.ZuhauseConnector{},

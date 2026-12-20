@@ -1,4 +1,4 @@
-# matrix-home-assistant (Zuhause)
+# mautrix-homeassistant (Zuhause)
 
 Eine Matrix-Bridge (mautrix-go bridgev2) für Home Assistant und einen Sprachagenten mit OpenAI-kompatibler
 Responses-API (bei mir Hermes). Sie gibt jeder Person drei Chats:
